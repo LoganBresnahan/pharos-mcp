@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Releases carry Elixir 1.20.5 (was 1.19.5). OTP stays 28.1.1.
+
 ## [0.4.0] — 2026-11-23
 
 ### Changed

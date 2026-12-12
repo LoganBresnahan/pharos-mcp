@@ -137,7 +137,7 @@ from the release after 0.2.2 (0.2.2 needs macOS 14). On Windows, install it insi
 
 ### 3. Build from source
 
-Requires Erlang/OTP 28.1.1, Elixir 1.19.5, Gleam 1.17 and a Rust
+Requires Erlang/OTP 28.1.1, Elixir 1.20.5, Gleam 1.17 and a Rust
 toolchain (for the native front end). See [Development](#development).
 
 [↑ top](#pharos)
@@ -1054,7 +1054,7 @@ Each repo's own decisions stay in its own ADRs.
 
 ## Development
 
-Requires Erlang/OTP 28.1.1, Elixir 1.19.5, Gleam 1.17, rebar3 3.27+,
+Requires Erlang/OTP 28.1.1, Elixir 1.20.5, Gleam 1.17, rebar3 3.27+,
 and Rust (stable, for the native front end in `shim/`). Pinned versions in
 [.tool-versions](.tool-versions) — `asdf install` resolves all of
 them.

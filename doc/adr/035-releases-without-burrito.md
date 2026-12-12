@@ -216,6 +216,13 @@ this change.
   (macos-14) has minos 14.0. So from the next release the Apple silicon build will need macOS 15,
   as the Intel build already does. That follows
   geex (251245a), whose maintainer chose it over pinning macOS 14 (pharos-mcp#11).
+- **Amended 2026-12-12: Elixir 1.20.5.** geex moved its `rel/build-runtime.sh` from Elixir 1.19.5
+  to 1.20.5 on 2026-12-11 (310aa41). pharos takes the same script, so the two are identical again.
+  OTP stays 28.1.1. Checked on 1.20.5 first: `mix compile --warnings-as-errors`, the suite twice,
+  the daemon integration suite, and a local release through `rel/smoke.sh`. Compiling mist now
+  prints `cannot infer signatures from :hpack_erl because it is not loaded`: 1.20's type inference
+  meeting the [ADR-011](011-mix-app-name-symlink-workaround.md) name mismatch. It is only noise,
+  and `--warnings-as-errors` still passes.
 - darwin-x64 depends on the macos-15-intel image, which GitHub will retire too. When it goes,
   `@pharos-mcp/darwin-x64` stops getting releases unless we cross-build.
 - npm installs and curl installs differ in one way, the in-place update (§5). Both are documented.

@@ -65,7 +65,7 @@ force-push-with-lease signs off the whole branch at once.
 
 Pharos is Gleam on the BEAM. You'll need:
 
-- Erlang/OTP 28.1, Elixir 1.19.5, Gleam 1.17.0, rebar3 3.27.0 —
+- Erlang/OTP 28.1, Elixir 1.20.5, Gleam 1.17.0, rebar3 3.27.0 —
   the exact versions are pinned in `.tool-versions` and matched by
   CI; `asdf install` gets you all four
 - Node (for the npm packaging tests; not needed for core
