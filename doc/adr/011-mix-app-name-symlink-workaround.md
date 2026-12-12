@@ -225,10 +225,10 @@ Retirement steps, in order, once any of `mist` / `glisten` /
    dep set.
 3. Delete `lib/mix/tasks/pharos/fix_app_names.ex` (~50 LOC) and
    the alias entry that referenced it.
-4. Drop the `LoganBresnahan/mix_gleam` archive override in
-   `.github/workflows/ci.yml` and `.github/workflows/release.yml`;
-   switch the `mix archive.install` lines to upstream
-   `mix_gleam`.
+4. Keep the `LoganBresnahan/mix_gleam` fork. It isn't part of this
+   workaround ([ADR-008](008-fork-mix-gleam.md) has its reasons), and
+   upstream can't build pharos for production. *(Corrected 2026-12-12:
+   this step said to switch back to upstream.)*
 5. Update this ADR's `Status:` to
    `Superseded by gleam-lang/gleam#5702 (released in Gleam 1.17.0);
    workaround removed 20XX-XX-XX`.

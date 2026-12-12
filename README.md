@@ -1060,7 +1060,7 @@ and Rust (stable, for the native front end in `shim/`). Pinned versions in
 them.
 
 ```bash
-mix archive.install --force github LoganBresnahan/mix_gleam  # one-time
+mix archive.install --force github LoganBresnahan/mix_gleam tag v0.7.0  # one-time
 mix deps.get
 mix compile
 mix gleam.test

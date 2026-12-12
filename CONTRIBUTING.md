@@ -85,7 +85,7 @@ correctly — `mix.exs` is authoritative for version resolution.
 
 ```
 asdf install                  # install pinned toolchains
-mix archive.install github LoganBresnahan/mix_gleam   # once; see ADR-008
+mix archive.install github LoganBresnahan/mix_gleam tag v0.7.0   # once; see ADR-008
 mix deps.get                  # fetch (aliased to also run gleam.deps.get)
 mix compile --warnings-as-errors   # what CI compiles with
 mix gleam.test                # 194 tests at last count

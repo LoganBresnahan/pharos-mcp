@@ -47,6 +47,26 @@ The first patches shipped in the fork (v0.7.0):
 - Bumped the project's own `:elixir` requirement from `~> 1.9` to `~> 1.15`
 - Promoted `0.7.0-dev` to `0.7.0`
 
+**Amended 2026-12-12: installed from a tag, and checked on Elixir 1.20.** CI, the release setup,
+README and CONTRIBUTING now install `tag v0.7.0` (fork commit 6c67e19), not whatever is on the
+fork's `main`, so a push there can't change a pharos build. Bump the tag in all of them together:
+
+```bash
+mix archive.install --force github LoganBresnahan/mix_gleam tag v0.7.0
+```
+
+- v0.7.0 also has two patches from 2026-05-04 that the list above leaves out: a `:prod` build
+  leaves `test/` out, and `mix gleam.test` runs in the `:test` environment.
+- The first is why upstream still can't replace the fork. With upstream `main` (0.7.0-dev) and the
+  `~> 0.7` requirement relaxed to let it in, a prod `mix compile` of pharos compiles `test/` and
+  stops at `gleeunit/should`, which prod doesn't have.
+- The tag works unchanged on Elixir 1.20.5 with OTP 28.1.1 (its sample project, and pharos's
+  suite) and on 1.20.4 with OTP 29.1.2 (its sample project). `Tuple.append/2` is still only
+  deprecated in 1.20, not the hard error the Context expected.
+- The fork has nothing to do with the `hpack_erl` naming bug
+  ([ADR-011](011-mix-app-name-symlink-workaround.md), gleam-lang/gleam#5702), which pharos hit two
+  days after the fork.
+
 ## Consequences
 
 **Easier:**

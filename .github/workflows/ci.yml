@@ -104,7 +104,7 @@ jobs:
         run: mix local.hex 2.4.2 --force
 
       - name: Install mix_gleam archive (LoganBresnahan/mix_gleam fork)
-        run: mix archive.install --force github LoganBresnahan/mix_gleam
+        run: mix archive.install --force github LoganBresnahan/mix_gleam tag v0.7.0
 
       - name: Fetch dependencies
         run: mix deps.get
@@ -232,7 +232,7 @@ jobs:
         run: mix local.hex 2.4.2 --force
 
       - name: Install mix_gleam archive (LoganBresnahan/mix_gleam fork)
-        run: mix archive.install --force github LoganBresnahan/mix_gleam
+        run: mix archive.install --force github LoganBresnahan/mix_gleam tag v0.7.0
 
       - name: Build the release
         if: ${{ !inputs.smoke_release }}
@@ -322,7 +322,7 @@ jobs:
         run: mix local.hex 2.4.2 --force
 
       - name: Install mix_gleam archive (LoganBresnahan/mix_gleam fork)
-        run: mix archive.install --force github LoganBresnahan/mix_gleam
+        run: mix archive.install --force github LoganBresnahan/mix_gleam tag v0.7.0
 
       # The full release steps (ADR-035): trim, the shim as bin/pharos,
       # the native check (a note here: setup-beam's OTP isn't the release
